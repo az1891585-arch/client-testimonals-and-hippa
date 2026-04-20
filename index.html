@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinical Revenue Group | Efficient Billing. Enhanced Revenue.</title>
+  <meta name="description" content="Clinical Revenue Group — Results-driven medical billing, credentialing, coding, and revenue cycle management. HIPAA compliant. We only get paid when you do." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo" aria-label="Clinical Revenue Group Home">
+    <img class="nav-logo-img" src="logo.png" alt="CRG Logo"
+      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+    <div class="nav-logo-fallback">
+      <svg viewBox="0 0 60 60" width="28" height="28">
+        <circle cx="30" cy="30" r="28" fill="#7a0000"/>
+        <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#c0c0c0" font-family="serif" font-size="20" font-weight="bold">CRG</text>
+      </svg>
+    </div>
+    <div class="nav-logo-text">
+      <div class="top">Clinical</div>
+      <div class="sub">Revenue Group</div>
+    </div>
+  </a>
+  <ul class="nav-links" role="navigation" aria-label="Main navigation">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#rcm">RCM</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#awards">Certifications</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta">Get Started</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about"        onclick="closeMobileMenu()">About</a>
+  <a href="#services"     onclick="closeMobileMenu()">Services</a>
+  <a href="#rcm"          onclick="closeMobileMenu()">RCM Cycle</a>
+  <a href="#testimonials" onclick="closeMobileMenu()">Client Reviews</a>
+  <a href="#awards"       onclick="closeMobileMenu()">Certifications</a>
+  <a href="#faq"          onclick="closeMobileMenu()">FAQ</a>
+  <a href="#contact"      onclick="closeMobileMenu()" style="color:var(--orange);font-weight:700;">Get Started →</a>
+</div>
+
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+  <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+  <div class="hero-wrapper">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>HIPAA Compliant &nbsp;·&nbsp; Results-Driven &nbsp;·&nbsp; USA Medical Billing</div>
+      <h1 class="hero-title">
+        <span class="line-white">Efficient Billing.</span>
+        <span class="line-orange">Enhanced Revenue.</span>
+      </h1>
+      <p class="hero-sub">Clinical Revenue Group is your end-to-end medical billing partner — from charge entry and claims submission to credentialing, coding, and AR follow-up. We only get paid when you do.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Start Billing Today</a>
+        <a href="#services" class="btn-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num"><span class="counter" data-target="98">0</span>%</div><div class="hero-stat-label">Clean Claim Rate</div></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><div class="hero-stat-num"><span class="counter" data-target="24">0</span>hr</div><div class="hero-stat-label">Billing Turnaround</div></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><div class="hero-stat-num"><span class="counter" data-target="50">0</span>+</div><div class="hero-stat-label">Specialties Served</div></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><div class="hero-stat-num"><span class="counter" data-target="100">0</span>%</div><div class="hero-stat-label">HIPAA Compliant</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TICKER ── -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Billing Services</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Front Office Management</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Credentialing</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Coding &amp; Audits</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Telemedicine Billing</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>AR Follow-Up &amp; Denial Management</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Revenue Cycle Management</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>HIPAA Compliant</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Transcription</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Billing Services</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Front Office Management</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Credentialing</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Coding &amp; Audits</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Telemedicine Billing</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>AR Follow-Up &amp; Denial Management</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Revenue Cycle Management</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>HIPAA Compliant</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Medical Transcription</div>
+  </div>
+</div>
+
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <div class="about-photo-card">
+          <img src="about-team.jpg" alt="Clinical Revenue Group team" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/>
+          <div class="img-placeholder"><span style="font-size:2rem;">📷</span><span>Add about-team.jpg to your folder</span></div>
+        </div>
+        <div class="about-card-quote">
+          <div class="big-quote" aria-hidden="true">"</div>
+          <p>Excellence is our foundation — we strive to go above and beyond, so you'll always know the most accurate, real-time status of your accounts.</p>
+          <div class="author">— Clinical Revenue Group</div>
+        </div>
+        <div class="about-badge"><div class="num">$0</div><div class="txt">Until You Get Paid</div></div>
+      </div>
+      <div>
+        <div class="section-label reveal">Who We Are</div>
+        <h2 class="section-title reveal reveal-delay-1">Your <em>Virtual Remote</em><br/>Business Office</h2>
+        <p class="section-body reveal reveal-delay-2">Clinical Revenue Group is a results-driven medical billing outsourced services provider with outstanding global credentials. Our highly qualified workforce handles every aspect of medical billing — from charge entry to AR follow-up to electronic data interchange — serving as a natural extension of your practice.</p>
+        <div class="about-features">
+          <div class="about-feature reveal"><div class="feature-icon">🛡️</div><div><div class="feature-title">HIPAA Compliant — Always</div><div class="feature-desc">Highest quality standards and strict HIPAA compliance across all workflows.</div></div></div>
+          <div class="about-feature reveal reveal-delay-1"><div class="feature-icon">⏱️</div><div><div class="feature-title">Same-Day Billing &amp; Prompt Follow-Up</div><div class="feature-desc">Claims submitted within 24 hours with continuous follow-up until resolved.</div></div></div>
+          <div class="about-feature reveal reveal-delay-2"><div class="feature-icon">💰</div><div><div class="feature-title">Performance-Based Pricing</div><div class="feature-desc">Contingent on monthly receipts — we only get paid when you do.</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-strip">
+      <div class="gallery-item"><img src="gallery-1.jpg" alt="CRG office" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/><div class="img-placeholder">📷 gallery-1.jpg</div></div>
+      <div class="gallery-item"><img src="gallery-2.jpg" alt="CRG team" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/><div class="img-placeholder">📷 gallery-2.jpg</div></div>
+      <div class="gallery-item"><img src="gallery-3.jpg" alt="CRG billing" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/><div class="img-placeholder">📷 gallery-3.jpg</div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header">
+      <div class="section-label reveal">What We Do</div>
+      <h2 class="section-title reveal reveal-delay-1">Our <em>Core Services</em></h2>
+      <p class="section-body reveal reveal-delay-2" style="max-width:600px;margin:0 auto;">Comprehensive outsourced medical billing and processing services — contingent upon your monthly receipts.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal"><div class="service-num">01</div><div class="service-icon">📋</div><div class="service-title">Medical Billing Services</div><p class="service-desc">End-to-end billing ecosystem management — claim development, submissions, appeals, payment posting, and reporting.</p><ul class="service-list"><li>Fee schedule review &amp; analysis</li><li>Eligibility verification</li><li>Rules-based claim scrubbing</li><li>Insurance follow-up &amp; AR management</li><li>Customized monthly financial reports</li></ul></div>
+      <div class="service-card reveal reveal-delay-1"><div class="service-num">02</div><div class="service-icon">🏢</div><div class="service-title">Front Office Management</div><p class="service-desc">Complete front-desk operations support to reduce claim denials and stimulate practice revenue.</p><ul class="service-list"><li>Patient scheduling &amp; demographics entry</li><li>Insurance verification</li><li>Referrals &amp; authorizations</li><li>Appointment reminders &amp; recalls</li><li>PHI maintenance &amp; HIPAA compliance</li></ul></div>
+      <div class="service-card reveal reveal-delay-2"><div class="service-num">03</div><div class="service-icon">✅</div><div class="service-title">Medical Credentialing</div><p class="service-desc">Rigorous credentialing for all provider types to ensure in-network billing status — across all 50 states.</p><ul class="service-list"><li>All-state credentialing</li><li>CAQH enrollment &amp; data gathering</li><li>Application submission &amp; payer comm.</li><li>Medicare revalidations</li><li>Re-credentialing &amp; demographic updates</li></ul></div>
+      <div class="service-card reveal"><div class="service-num">04</div><div class="service-icon">💻</div><div class="service-title">Medical Coding Services</div><p class="service-desc">Accurate coding that empowers financial and compliance goals — correct first-time submissions every time.</p><ul class="service-list"><li>ICD-10 CM, CPT, HCPCS, NDC &amp; Modifiers</li><li>Provider note audits &amp; code reviews</li><li>Specialty &amp; payer-specific requirements</li><li>Coding accuracy improvement</li></ul></div>
+      <div class="service-card reveal reveal-delay-1"><div class="service-num">05</div><div class="service-icon">📱</div><div class="service-title">Telemedicine Billing</div><p class="service-desc">Specialized telemedicine billing — all major private and government insurances covered.</p><ul class="service-list"><li>Telehealth claim submissions</li><li>Place of service &amp; modifier compliance</li><li>Plan benefits verification</li><li>Daily rules monitoring &amp; updates</li></ul></div>
+      <div class="service-card reveal reveal-delay-2"><div class="service-num">06</div><div class="service-icon">🎙️</div><div class="service-title">Medical Transcription</div><p class="service-desc">Convert voice-recorded reports into accurate written documents — 24-hour turnaround, all major EHR systems.</p><ul class="service-list"><li>24-hour turnaround time</li><li>Any phone, handheld, or android device</li><li>Highest quality accuracy</li><li>Full HIPAA compliance</li></ul></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ RCM ══ -->
+<section id="rcm">
+  <div class="container">
+    <div class="rcm-grid">
+      <div>
+        <div class="section-label reveal">Revenue Cycle</div>
+        <h2 class="section-title reveal reveal-delay-1">Complete <em>End-to-End</em><br/>RCM Management</h2>
+        <p class="section-body reveal reveal-delay-2">Our Revenue Cycle Management covers every touchpoint from patient registration to final payment — ensuring zero revenue leakage and maximum reimbursement.</p>
+        <ul class="rcm-checklist reveal reveal-delay-3">
+          <li><span>✓</span> Medicare &amp; CMS guideline compliance</li>
+          <li><span>✓</span> MIPS / MACRA reporting support</li>
+          <li><span>✓</span> Practice management consultation</li>
+          <li><span>✓</span> Workflow optimization &amp; reporting</li>
+        </ul>
+        <a href="#contact" class="btn-primary reveal">Talk to Our RCM Team</a>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="rcm-wheel">
+          <div class="rcm-node"><div class="node-icon">📋</div><div class="node-label">Patient Registration</div></div>
+          <div class="rcm-node"><div class="node-icon">💳</div><div class="node-label">Charge Entry</div></div>
+          <div class="rcm-node"><div class="node-icon">⚕️</div><div class="node-label">Medical Coding</div></div>
+          <div class="rcm-node"><div class="node-icon">📊</div><div class="node-label">Reporting &amp; Improvement</div></div>
+          <div class="rcm-node center-node"><div class="node-label">Revenue Cycle Management</div></div>
+          <div class="rcm-node"><div class="node-icon">📨</div><div class="node-label">Claims Submission</div></div>
+          <div class="rcm-node"><div class="node-icon">🏥</div><div class="node-label">Patient Billing</div></div>
+          <div class="rcm-node"><div class="node-icon">💰</div><div class="node-label">Payment Posting</div></div>
+          <div class="rcm-node"><div class="node-icon">🔄</div><div class="node-label">AR &amp; Denial Mgmt</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ BENEFITS ══ -->
+<section id="benefits">
+  <div class="container">
+    <div class="benefits-header"><div class="section-label reveal">Why CRG</div><h2 class="section-title reveal reveal-delay-1">What You <em>Will Get</em></h2></div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal"><div class="benefit-icon">⚡</div><div class="benefit-title">Efficiency</div><div class="benefit-desc">Focus on patients instead of business administration. Grow your practice while we handle the billing.</div></div>
+      <div class="benefit-card reveal reveal-delay-1"><div class="benefit-icon">🎯</div><div class="benefit-title">Simplicity</div><div class="benefit-desc">We manage revenue cycles so you can handle patients with timeliness, effectiveness, and solid focus.</div></div>
+      <div class="benefit-card reveal reveal-delay-2"><div class="benefit-icon">📈</div><div class="benefit-title">Performance</div><div class="benefit-desc">Higher reimbursements and lower AR. Deep payer contract knowledge means maximum revenue for you.</div></div>
+      <div class="benefit-card reveal"><div class="benefit-icon">💨</div><div class="benefit-title">Get Paid Faster</div><div class="benefit-desc">Fewer rejections and proper claims tracking. Claims reimbursed on the first try, without delays.</div></div>
+      <div class="benefit-card reveal reveal-delay-1"><div class="benefit-icon">🚀</div><div class="benefit-title">Easy Implementation</div><div class="benefit-desc">Fast, simple transition of RCM services. Work on the EHR/EMR of your choice — we fully adapt.</div></div>
+      <div class="benefit-card reveal reveal-delay-2"><div class="benefit-icon">🛡️</div><div class="benefit-title">Compliance</div><div class="benefit-desc">We strictly follow all HIPAA guidelines. Your data is protected at every stage of the billing process.</div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CLIENTS ══ -->
+<section id="clients">
+  <div class="container">
+    <div class="clients-header">
+      <div class="section-label reveal">Who We Serve</div>
+      <h2 class="section-title reveal reveal-delay-1">Trusted by <em>Every</em> Practice Type</h2>
+      <p class="section-body reveal reveal-delay-2" style="max-width:550px;margin:0 auto;">From large hospitals to solo practitioners — serving the full spectrum of US healthcare providers.</p>
+    </div>
+    <div class="clients-grid">
+      <div class="client-chip reveal"><span>🔬</span> Medical Laboratories</div>
+      <div class="client-chip reveal reveal-delay-1"><span>💉</span> Vaccination Centers</div>
+      <div class="client-chip reveal reveal-delay-2"><span>🦠</span> Covid-19 Testing Centers</div>
+      <div class="client-chip reveal"><span>🏥</span> Medical Clinics</div>
+      <div class="client-chip reveal reveal-delay-1"><span>🦷</span> Dental Clinics</div>
+      <div class="client-chip reveal reveal-delay-2"><span>🏛️</span> FQHCs</div>
+      <div class="client-chip reveal"><span>🩻</span> Imaging Centers</div>
+      <div class="client-chip reveal reveal-delay-1"><span>👨‍⚕️</span> Physicians &amp; Surgeons</div>
+      <div class="client-chip reveal reveal-delay-2"><span>🏃</span> Physical Therapy Clinics</div>
+      <div class="client-chip reveal"><span>🧠</span> Psychiatric Clinics</div>
+      <div class="client-chip reveal reveal-delay-1"><span>♻️</span> Rehabilitation Centers</div>
+      <div class="client-chip reveal reveal-delay-2"><span>🛏️</span> Nursing Homes</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     CLIENT TESTIMONIALS
+     ══════════════════════════════════════════════════════ -->
+<section id="testimonials">
+  <div class="container">
+
+    <div class="testimonials-header">
+      <div class="section-label reveal">Real Stories</div>
+      <h2 class="section-title reveal reveal-delay-1">What Our <em>Clients Say</em></h2>
+      <p class="section-body reveal reveal-delay-2" style="max-width:580px;margin:0 auto;">
+        Don't take our word for it — hear directly from the healthcare providers whose revenue we've transformed across the country.
+      </p>
+    </div>
+
+    <!-- Rating summary bar -->
+    <div class="rating-bar reveal">
+      <div class="rating-stars-row">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+      </div>
+      <div class="rating-score">4.9 <span class="rating-score-sub">/ 5.0</span></div>
+      <div class="rating-divider"></div>
+      <div class="rating-platforms">
+        <div class="rating-platform"><span class="rp-logo">G</span> Google <span class="rp-stars">★★★★★</span></div>
+        <div class="rating-platform"><span class="rp-logo">C</span> Clutch <span class="rp-stars">★★★★★</span></div>
+        <div class="rating-platform"><span class="rp-logo bbb">B</span> BBB <span class="rp-stars">A+</span></div>
+      </div>
+      <div class="rating-count">Based on 120+ verified reviews</div>
+    </div>
+
+    <!-- Slider -->
+    <div class="testimonials-slider reveal">
+      <div class="testimonials-track" id="testimonialsTrack">
+
+        <!-- Card 1 -->
+        <div class="testimonial-card">
+          <div class="tc-top">
+            <div class="tc-quote">❝</div>
+            <div class="tc-stars">★★★★★</div>
+          </div>
+          <p class="tc-text">Honestly, I was nervous about outsourcing our billing. We'd had bad experiences before — claims sitting unpaid for months, no one to call. CRG changed all that. Within the first 60 days our collections jumped and my front desk stopped dreading Monday mornings. The team actually picks up the phone when I call. That alone is worth everything.</p>
+          <div class="tc-author">
+            <div class="tc-avatar" style="background:linear-gradient(135deg,#7a0000,#a00000);">DR</div>
+            <div class="tc-info">
+              <div class="tc-name">Dr. Rachel Nguyen, MD</div>
+              <div class="tc-role">Family Medicine Practice · Houston, TX</div>
+            </div>
+            <div class="tc-verified">✓ Verified</div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card">
+          <div class="tc-top">
+            <div class="tc-quote">❝</div>
+            <div class="tc-stars">★★★★★</div>
+          </div>
+          <p class="tc-text">Running a physical therapy clinic means I'm always in sessions — I don't have time to chase insurance companies. CRG handles everything, and I mean everything. Credentialing, AR follow-up, denial appeals. I finally looked at our numbers last quarter and had the best revenue month in our 8-year history. I genuinely wish I'd found them sooner.</p>
+          <div class="tc-author">
+            <div class="tc-avatar" style="background:linear-gradient(135deg,#ff5500,#ff751f);">MK</div>
+            <div class="tc-info">
+              <div class="tc-name">Marcus K., DPT</div>
+              <div class="tc-role">Physical Therapy Clinic · Orlando, FL</div>
+            </div>
+            <div class="tc-verified">✓ Verified</div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card">
+          <div class="tc-top">
+            <div class="tc-quote">❝</div>
+            <div class="tc-stars">★★★★★</div>
+          </div>
+          <p class="tc-text">I manage billing for three dental clinics and before CRG, it was a constant headache. Different payer rules, constant rejections, staff who kept quitting. CRG came in, streamlined everything, and our denial rate dropped from around 18% to under 4% in about three months. Their coding team actually knows dental billing — rare to find that combination.</p>
+          <div class="tc-author">
+            <div class="tc-avatar" style="background:linear-gradient(135deg,#4a0000,#7a0000);">SA</div>
+            <div class="tc-info">
+              <div class="tc-name">Sandra Alvarez</div>
+              <div class="tc-role">Operations Manager · Multi-Location Dental Group, AZ</div>
+            </div>
+            <div class="tc-verified">✓ Verified</div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="testimonial-card">
+          <div class="tc-top">
+            <div class="tc-quote">❝</div>
+            <div class="tc-stars">★★★★★</div>
+          </div>
+          <p class="tc-text">Psychiatric billing is notoriously complicated — prior auths, session limits, dual diagnoses, the works. Most billing companies don't really get it. CRG does. They assigned us a dedicated specialist who actually understands behavioral health coding, and our reimbursements went up 23% in the first six months. My patients get better care because I'm not stressed about money anymore.</p>
+          <div class="tc-author">
+            <div class="tc-avatar" style="background:linear-gradient(135deg,#ff751f,#ffaa50);">JP</div>
+            <div class="tc-info">
+              <div class="tc-name">Dr. James Patel, DO</div>
+              <div class="tc-role">Psychiatric Clinic · Chicago, IL</div>
+            </div>
+            <div class="tc-verified">✓ Verified</div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="testimonial-card">
+          <div class="tc-top">
+            <div class="tc-quote">❝</div>
+            <div class="tc-stars">★★★★★</div>
+          </div>
+          <p class="tc-text">We operate a molecular testing lab and COVID-era billing nearly broke us. CRG stepped in during the chaos and honestly kept us afloat. They navigated the changing CMS rules faster than we could even read them. Now that things have stabilized, we trust them completely with our revenue cycle. No surprises, no excuses — just results month after month.</p>
+          <div class="tc-author">
+            <div class="tc-avatar" style="background:linear-gradient(135deg,#7a0000,#ff751f);">LT</div>
+            <div class="tc-info">
+              <div class="tc-name">Linda Thorne</div>
+              <div class="tc-role">Lab Director · MedCore Diagnostics, Atlanta, GA</div>
+            </div>
+            <div class="tc-verified">✓ Verified</div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="testimonial-card">
+          <div class="tc-top">
+            <div class="tc-quote">❝</div>
+            <div class="tc-stars">★★★★★</div>
+          </div>
+          <p class="tc-text">Switching billing companies mid-year felt like a massive risk. The CRG team made the transition so smooth I barely noticed it happening. Within two weeks they had our entire AR under control and were submitting cleaner claims than we'd ever had. Our front desk staff commented that the insurance calls had basically stopped. That's how good these people are.</p>
+          <div class="tc-author">
+            <div class="tc-avatar" style="background:linear-gradient(135deg,#a00000,#ff3300);">TW</div>
+            <div class="tc-info">
+              <div class="tc-name">Tonya Williams</div>
+              <div class="tc-role">Practice Administrator · Rehabilitation Center, Columbus, OH</div>
+            </div>
+            <div class="tc-verified">✓ Verified</div>
+          </div>
+        </div>
+
+      </div><!-- /track -->
+    </div><!-- /slider -->
+
+    <!-- Controls -->
+    <div class="slider-controls">
+      <button class="slider-btn" id="sliderPrev" aria-label="Previous">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="slider-btn" id="sliderNext" aria-label="Next">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     AWARDS & QUALITY COMPLIANCE CERTIFICATES
+     ══════════════════════════════════════════════════════ -->
+<section id="awards">
+  <div class="container">
+
+    <div class="awards-header">
+      <div class="section-label reveal">Recognized Excellence</div>
+      <h2 class="section-title reveal reveal-delay-1">Awards &amp; Quality<br/><em>Compliance Certificates</em></h2>
+      <p class="section-body reveal reveal-delay-2" style="max-width:620px;margin:0 auto;">
+        Our commitment to quality, data security, and regulatory compliance is backed by
+        industry-recognized certifications — giving your practice total confidence and peace of mind.
+      </p>
+    </div>
+
+    <!-- Primary 4 large shield badges -->
+    <div class="awards-primary">
+
+      <div class="award-shield-card reveal">
+        <div class="award-shield-wrap award-color-orange">
+          <svg viewBox="0 0 100 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5L10 22V54C10 76 28 96 50 110C72 96 90 76 90 54V22L50 5Z" fill="rgba(255,117,31,0.18)" stroke="rgba(255,117,31,0.6)" stroke-width="2.5"/>
+            <path d="M50 18L20 32V54C20 72 33 88 50 100C67 88 80 72 80 54V32L50 18Z" fill="rgba(255,117,31,0.10)"/>
+            <text x="50" y="52" text-anchor="middle" fill="#ff751f" font-family="Arial,sans-serif" font-weight="800" font-size="13" letter-spacing="1">HIPAA</text>
+            <path d="M36 58l10 10 18-20" stroke="#ff751f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="award-shine"></div>
+        </div>
+        <div class="award-text">
+          <div class="award-cert-name">HIPAA Compliant</div>
+          <div class="award-cert-body">Health Insurance Portability &amp; Accountability Act</div>
+          <div class="award-cert-year">✓ Certified 2024–2026</div>
+        </div>
+      </div>
+
+      <div class="award-shield-card reveal reveal-delay-1">
+        <div class="award-shield-wrap award-color-crimson">
+          <svg viewBox="0 0 100 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5L10 22V54C10 76 28 96 50 110C72 96 90 76 90 54V22L50 5Z" fill="rgba(122,0,0,0.28)" stroke="rgba(180,0,0,0.7)" stroke-width="2.5"/>
+            <path d="M50 18L20 32V54C20 72 33 88 50 100C67 88 80 72 80 54V32L50 18Z" fill="rgba(122,0,0,0.15)"/>
+            <text x="50" y="48" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-weight="900" font-size="16" letter-spacing="1">AAPC</text>
+            <text x="50" y="64" text-anchor="middle" fill="rgba(255,200,200,0.8)" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">CERTIFIED</text>
+          </svg>
+          <div class="award-shine"></div>
+        </div>
+        <div class="award-text">
+          <div class="award-cert-name">AAPC Certified</div>
+          <div class="award-cert-body">American Academy of Professional Coders</div>
+          <div class="award-cert-year">✓ Active Membership</div>
+        </div>
+      </div>
+
+      <div class="award-shield-card reveal reveal-delay-2">
+        <div class="award-shield-wrap award-color-gold">
+          <svg viewBox="0 0 100 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5L10 22V54C10 76 28 96 50 110C72 96 90 76 90 54V22L50 5Z" fill="rgba(255,150,0,0.18)" stroke="rgba(255,160,30,0.7)" stroke-width="2.5"/>
+            <path d="M50 18L20 32V54C20 72 33 88 50 100C67 88 80 72 80 54V32L50 18Z" fill="rgba(255,150,0,0.10)"/>
+            <text x="50" y="46" text-anchor="middle" fill="#ffaa30" font-family="Arial,sans-serif" font-weight="900" font-size="22">A+</text>
+            <text x="50" y="62" text-anchor="middle" fill="rgba(255,200,100,0.7)" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">BBB RATED</text>
+          </svg>
+          <div class="award-shine"></div>
+        </div>
+        <div class="award-text">
+          <div class="award-cert-name">BBB Accredited A+</div>
+          <div class="award-cert-body">Better Business Bureau — Highest Rating</div>
+          <div class="award-cert-year">✓ Accredited Business</div>
+        </div>
+      </div>
+
+      <div class="award-shield-card reveal reveal-delay-3">
+        <div class="award-shield-wrap award-color-teal">
+          <svg viewBox="0 0 100 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5L10 22V54C10 76 28 96 50 110C72 96 90 76 90 54V22L50 5Z" fill="rgba(0,160,140,0.15)" stroke="rgba(0,180,160,0.6)" stroke-width="2.5"/>
+            <path d="M50 18L20 32V54C20 72 33 88 50 100C67 88 80 72 80 54V32L50 18Z" fill="rgba(0,160,140,0.08)"/>
+            <text x="50" y="48" text-anchor="middle" fill="#00c8b0" font-family="Arial,sans-serif" font-weight="800" font-size="14">ISO</text>
+            <text x="50" y="64" text-anchor="middle" fill="rgba(0,200,180,0.75)" font-family="Arial,sans-serif" font-weight="700" font-size="9">9001:2015</text>
+          </svg>
+          <div class="award-shine"></div>
+        </div>
+        <div class="award-text">
+          <div class="award-cert-name">ISO 9001:2015</div>
+          <div class="award-cert-body">International Quality Management Standard</div>
+          <div class="award-cert-year">✓ Quality Certified</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Secondary compliance certificates -->
+    <div class="certs-label reveal"><span>Additional Compliance &amp; Memberships</span></div>
+
+    <div class="certs-grid">
+      <div class="cert-row reveal">
+        <div class="cert-row-icon" style="color:#5df0a0;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        </div>
+        <div class="cert-row-info">
+          <div class="cert-row-name">SOC 2 Type II Compliant</div>
+          <div class="cert-row-desc">Service Organization Controls for data security &amp; availability</div>
+        </div>
+        <div class="cert-row-pill cert-pill-green">Compliant</div>
+      </div>
+
+      <div class="cert-row reveal reveal-delay-1">
+        <div class="cert-row-icon" style="color:#60a5fa;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <div class="cert-row-info">
+          <div class="cert-row-name">CMS Approved Biller</div>
+          <div class="cert-row-desc">Centers for Medicare &amp; Medicaid Services — approved billing provider</div>
+        </div>
+        <div class="cert-row-pill cert-pill-blue">Approved</div>
+      </div>
+
+      <div class="cert-row reveal">
+        <div class="cert-row-icon" style="color:#c084fc;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        </div>
+        <div class="cert-row-info">
+          <div class="cert-row-name">AHIMA Membership</div>
+          <div class="cert-row-desc">American Health Information Management Association</div>
+        </div>
+        <div class="cert-row-pill cert-pill-purple">Member</div>
+      </div>
+
+      <div class="cert-row reveal reveal-delay-1">
+        <div class="cert-row-icon" style="color:#ff751f;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/></svg>
+        </div>
+        <div class="cert-row-info">
+          <div class="cert-row-name">ICD-10 Certified</div>
+          <div class="cert-row-desc">Full proficiency in ICD-10-CM and ICD-10-PCS coding systems</div>
+        </div>
+        <div class="cert-row-pill cert-pill-orange">Certified</div>
+      </div>
+
+      <div class="cert-row reveal">
+        <div class="cert-row-icon" style="color:#5df0a0;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <div class="cert-row-info">
+          <div class="cert-row-name">MGMA Member</div>
+          <div class="cert-row-desc">Medical Group Management Association — industry best practices adherence</div>
+        </div>
+        <div class="cert-row-pill cert-pill-green">Member</div>
+      </div>
+
+      <div class="cert-row reveal reveal-delay-1">
+        <div class="cert-row-icon" style="color:#60a5fa;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <div class="cert-row-info">
+          <div class="cert-row-name">MIPS / MACRA Ready</div>
+          <div class="cert-row-desc">Merit-based Incentive Payment System &amp; MACRA reporting fully compliant</div>
+        </div>
+        <div class="cert-row-pill cert-pill-blue">Ready</div>
+      </div>
+    </div>
+
+    <!-- Trust number strip -->
+    <div class="awards-trust-strip reveal">
+      <div class="ts-item"><div class="ts-num">12+</div><div class="ts-label">Years in Business</div></div>
+      <div class="ts-divider"></div>
+      <div class="ts-item"><div class="ts-num">500+</div><div class="ts-label">Providers Served</div></div>
+      <div class="ts-divider"></div>
+      <div class="ts-item"><div class="ts-num">$200M+</div><div class="ts-label">Revenue Recovered</div></div>
+      <div class="ts-divider"></div>
+      <div class="ts-item"><div class="ts-num">50</div><div class="ts-label">States Covered</div></div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══ FAQ ══ -->
+<section id="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div>
+        <div class="section-label reveal">FAQ</div>
+        <h2 class="section-title reveal reveal-delay-1">Frequently<br/><em>Asked</em> Questions</h2>
+        <p class="section-body reveal reveal-delay-2" style="margin-bottom:2rem;">Have more questions? Email us at <a href="mailto:contactus@clinicalrevenuegroup.com" style="color:var(--orange);text-decoration:none;">contactus@clinicalrevenuegroup.com</a></p>
+        <a href="#contact" class="btn-primary reveal reveal-delay-3">Contact Us Now</a>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Why choose Clinical Revenue Group?<span class="faq-chevron"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer">We are the most adaptable and cost-effective option in the business. We work on the EHR/EMR of your choosing and our pricing is contingent upon your monthly receipts — we only get paid when you do.</div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">How long does setup take?<span class="faq-chevron"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer">You can start immediately. Setup is fast and easy — we handle the transition so you experience zero disruption to your practice workflow.</div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Do I need to use CRG's billing software?<span class="faq-chevron"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer">No. You can use the EHR/EMR of your choice — we work on all of them. We can also suggest multiple software options to fit your practice needs.</div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Does CRG provide medical coding services?<span class="faq-chevron"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer">Yes! We have a team of highly trained coders for ICD-10 CM, CPT, HCPCS, NDC, Modifiers, provider note audits, and specialty/payer-specific coding requirements.</div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">How does your pricing model work?<span class="faq-chevron"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer">Our costs are contingent upon your monthly receipts. If your activity drops, so does your billing expense. You only pay when you get reimbursed.</div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Is Clinical Revenue Group HIPAA compliant?<span class="faq-chevron"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer">Absolutely. HIPAA compliance is non-negotiable for us. We strictly follow all HIPAA guidelines, maintain PHI security, and ensure full compliance at every stage.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-header">
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-title reveal reveal-delay-1">Let's <em>Get Started</em></h2>
+      <p class="section-body reveal reveal-delay-2" style="max-width:500px;margin:0 auto;">Ready to optimize your revenue cycle? Fill out the form and a specialist will respond within 24 hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div>
+          <div class="section-label">Get In Touch</div>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;margin-bottom:0.5rem;">We're always<br/><em style="color:var(--orange);">here for you</em></h3>
+          <p class="section-body" style="font-size:0.9rem;margin-top:0.75rem;">Never too busy to respond to your call or email. You'll always know the most accurate, real-time status of your accounts.</p>
+        </div>
+        <div class="contact-item"><div class="contact-item-icon">✉️</div><div><div class="contact-label">Email</div><div class="contact-value"><a href="mailto:contactus@clinicalrevenuegroup.com">contactus@clinicalrevenuegroup.com</a></div></div></div>
+        <div class="contact-item"><div class="contact-item-icon">📞</div><div><div class="contact-label">Phone</div><div class="contact-value"><a href="tel:+15550000000">+1 (555) 000-0000</a></div></div></div>
+        <div class="contact-item"><div class="contact-item-icon">🌐</div><div><div class="contact-label">Website</div><div class="contact-value"><a href="https://www.clinicalrevenuegroup.com" target="_blank" rel="noopener">www.clinicalrevenuegroup.com</a></div></div></div>
+        <div class="contact-item"><div class="contact-item-icon">📍</div><div><div class="contact-label">Office</div><div class="contact-value">123 Medical Drive, Suite 400<br/>New York, NY 10001</div></div></div>
+        <div class="trust-badges">
+          <div class="trust-badge"><span class="trust-badge-dot dot-green"></span> HIPAA COMPLIANT</div>
+          <div class="trust-badge"><span class="trust-badge-dot dot-orange"></span> 98% CLEAN CLAIM RATE</div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <form class="contact-form" id="contactForm" name="crg-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="crg-contact" />
+          <p style="display:none;"><input name="bot-field" /></p>
+          <div class="form-row">
+            <div class="form-group"><label for="firstName">First Name *</label><input type="text" id="firstName" name="firstName" placeholder="John" required autocomplete="given-name" /></div>
+            <div class="form-group"><label for="lastName">Last Name *</label><input type="text" id="lastName" name="lastName" placeholder="Smith" required autocomplete="family-name" /></div>
+          </div>
+          <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" name="email" placeholder="john@yourpractice.com" required autocomplete="email" /></div>
+          <div class="form-row">
+            <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" autocomplete="tel" /></div>
+            <div class="form-group"><label for="practiceType">Practice Type *</label>
+              <select id="practiceType" name="practiceType" required>
+                <option value="" disabled selected>Select specialty</option>
+                <option>Medical Clinic</option><option>Dental Clinic</option><option>Physical Therapy</option>
+                <option>Psychiatry / Psychology</option><option>Medical Laboratory</option><option>Imaging Center</option>
+                <option>Rehabilitation Center</option><option>Physician / Surgeon Practice</option>
+                <option>Nursing Home</option><option>FQHC</option><option>Telemedicine</option><option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group"><label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="" disabled selected>Which service?</option>
+              <option>Medical Billing Services</option><option>Front Office Management</option>
+              <option>Medical Credentialing</option><option>Medical Coding Services</option>
+              <option>Telemedicine Billing</option><option>Medical Transcription</option>
+              <option>Full Revenue Cycle Management</option><option>Multiple Services</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us about your practice and what you're looking for..."></textarea></div>
+          <button type="submit" class="form-submit" id="submitBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Message
+          </button>
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+            <div class="success-icon">✅</div><div class="success-title">Message Sent Successfully!</div>
+            <div class="success-sub">A specialist will get back to you within 24 hours.</div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo-wrap">
+        <img src="logo.png" alt="CRG Logo" onerror="this.style.display='none';" />
+        <div><div class="footer-company-name">Clinical Revenue Group</div><div class="footer-tagline">Efficient Billing · Enhanced Revenue</div></div>
+      </div>
+      <p>Results-driven medical billing outsourced services provider. HIPAA compliant, performance-based, and always in your corner.</p>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/company/YOUR-PAGE" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">in</a>
+        <a href="https://facebook.com/YOUR-PAGE" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook">f</a>
+        <a href="mailto:contactus@clinicalrevenuegroup.com" class="social-btn" aria-label="Email">@</a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul class="footer-links"><li><a href="#services">Medical Billing</a></li><li><a href="#services">Front Office Mgmt</a></li><li><a href="#services">Credentialing</a></li><li><a href="#services">Medical Coding</a></li><li><a href="#services">Telemedicine Billing</a></li><li><a href="#services">Transcription</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul class="footer-links"><li><a href="#about">About CRG</a></li><li><a href="#rcm">RCM Cycle</a></li><li><a href="#testimonials">Client Reviews</a></li><li><a href="#awards">Certifications</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul class="footer-links"><li><a href="mailto:contactus@clinicalrevenuegroup.com">Email Us</a></li><li><a href="tel:+15550000000">+1 (555) 000-0000</a></li><li><a href="https://www.clinicalrevenuegroup.com" target="_blank" rel="noopener">Our Website</a></li><li><a href="#contact">Get a Quote</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Clinical Revenue Group. All rights reserved.</p>
+    <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><div class="hipaa-badge"><span class="hipaa-dot"></span> HIPAA COMPLIANT</div></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
